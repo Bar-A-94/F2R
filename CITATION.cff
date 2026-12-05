@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "First-to-Repeat Sampling (F2R): Adaptive Majority Voting at a Fraction of the Cost"
+authors:
+  - family-names: Alon
+    given-names: Bar
+    affiliation: "Tel Aviv University"
+  - family-names: Alon
+    given-names: Din
+    affiliation: "Technion"
+  - family-names: Wolf
+    given-names: Lior
+    affiliation: "Tel Aviv University"
+version: 0.1.0
+repository-code: "https://github.com/Bar-A-94/F2R"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "First-to-Repeat Sampling (F2R): Adaptive Majority Voting at a Fraction of the Cost"
+  authors:
+    - family-names: Alon
+      given-names: Bar
+    - family-names: Alon
+      given-names: Din
+    - family-names: Wolf
+      given-names: Lior
+  collection-title: "Proceedings of the 20th Conference of the European Chapter of the Association for Computational Linguistics (EACL 2027)"
+  year: 2027

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "f2r"
+version = "0.1.0"
+description = "First-to-Repeat Sampling (F2R): Adaptive Majority Voting at a Fraction of the Cost"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Bar Alon"}]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "datasets>=2.18", "math-verify>=0.5", "pillow"]
+
+[project.optional-dependencies]
+vllm = ["vllm>=0.10.2"]
+server = ["openai>=1.40"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+f2r = "f2r.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+f2r = ["benchmarks.json", "models.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["network: needs the Hugging Face Hub"]
